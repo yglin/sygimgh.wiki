@@ -1,4 +1,4 @@
-# DAG
+# DAG - Directed Acyclic Graph
 Flow controller, manipulates nodes.
 
 # Node

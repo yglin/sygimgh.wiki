@@ -12,8 +12,8 @@ Defines a Node. What data of a Node, and how to Housekeep it.
 ## Properties
 |    NAME    |  TYPE  |             DESCRIPTION             | DEFAULT |
 |:----------:|:------:|:-----------------------------------:|:-------:|
-| attributes | object | Collection of attribute definitions |    {}   |
-|    title   | string |     Display title of this manual    |    ""   |
 |     id     | string |        An UUID of this manual       |   UUID  |
-|   screws   | object |      Collection of Screw rules      |    {}   |
+|    title   | string |     Display title of this manual    |    ""   |
+| attributes | object | Collection of **Attributes**        |    {}   |
+|   screws   | object |      Collection of **Screw** rules  |    {}   |
 

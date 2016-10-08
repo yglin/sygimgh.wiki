@@ -8,7 +8,7 @@ Data provider, just holding data and its source.
 Defines a data item. How to process or display it.
 
 # Manual
-Defines a Node. What data of a Node, and how to Housekeep it.
+Defines a **Node**. A **Node**'s relationship, what attributes of a **Node**, and how to **Screw** it.
 ## Properties
 |    NAME    |  TYPE  |             DESCRIPTION             | DEFAULT |
 |:----------:|:------:|:-----------------------------------:|:-------:|

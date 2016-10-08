@@ -1,0 +1,19 @@
+# DAG
+Flow controller, manipulates nodes.
+
+# Node
+Data provider, just holding data and its source.
+
+# Attribute
+Defines a data item. How to process or display it.
+
+# Manual
+Defines a Node. What data of a Node, and how to Housekeep it.
+## Properties
+|    NAME    |  TYPE  |             DESCRIPTION             | DEFAULT |
+|:----------:|:------:|:-----------------------------------:|:-------:|
+| attributes | object | Collection of attribute definitions |    {}   |
+|    title   | string |     Display title of this manual    |    ""   |
+|     id     | string |        An UUID of this manual       |   UUID  |
+|   screws   | object |      Collection of Screw rules      |    {}   |
+

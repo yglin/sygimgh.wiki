@@ -1,3 +1,3 @@
 Welcome to the sygimgh wiki!
 
-* [[User Stories|UserStories]]
+* [[User Stories|User Stories]]

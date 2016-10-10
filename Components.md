@@ -1,5 +1,5 @@
 # DAG - Directed Acyclic Graph
-Flow controller, manipulates nodes.
+Flow controller, holding and manipulating nodes, manuals, screws.
 
 # Node
 Data provider, just holding data and its source.
